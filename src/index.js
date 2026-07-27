@@ -1,18 +1,15 @@
 import React from 'react';
 import ReactDOM from 'react-dom/client';
 import './index.css';
-// import App from './App';
-import Navbar from './COMPONENTS/NAVEBAR/Navbar';
-// import Card from './COMPONENTS/CARD/Card';
-import Home from './PAGES/Home';
+import App from './App';
+
 
 import reportWebVitals from './reportWebVitals';
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
   <React.StrictMode>
-    <Navbar />
-    <Home />
+   <App />
     
     
     {/* <App /> */}
